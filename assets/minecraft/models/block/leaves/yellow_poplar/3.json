@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves/_base/leaves3",
+  "textures": {
+    "all": "minecraft:block/yellow_poplar_leaves",
+	"bush": "minecraft:block/leaves/bushy_yellow_poplar_leaves"
+  }
+}
