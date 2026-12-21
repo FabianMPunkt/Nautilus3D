@@ -31,6 +31,9 @@
 			MangroveLeaves: true,
 			CherryLeaves: true,
 			PaleOakLeaves: true,
+			RedPoplarLeaves: true,
+			OrangePoplarLeaves: true,
+			YellowPoplarLeaves: true,
 			AzaleaLeaves: true,
 			FloweringAzaleaLeaves: true
 		},
